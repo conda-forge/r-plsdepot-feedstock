@@ -3,7 +3,7 @@
 
 package:
   name: r-plsdepot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 439d77814dbf79484aefbf483174eb3849d797491d6ecc5670a0650bf1ffc966
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
